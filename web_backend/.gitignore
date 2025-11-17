@@ -1,0 +1,24 @@
+# 数据库文件
+*.sqlite
+*.sqlite3
+*.db
+
+# 构建产物
+record_backend
+record_backend_*
+*.exe
+
+# Go 相关
+*.test
+*.out
+go.work
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志
+*.log
+
